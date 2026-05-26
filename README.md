@@ -6,23 +6,11 @@ A Claude Code skill that helps subject matter experts build their LinkedIn prese
 
 This skill takes a professional through a structured flow:
 
-1. **Fast onboarding** — 2 questions + pulls your LinkedIn profile directly from your logged-in browser via Claude in Chrome
-2. **Source intake** — reads your resume, portfolio, case studies, meeting notes, or any raw material you share
-3. **Profile summary** — builds a concise expert profile with your core expertise areas, voice themes, and unique advantages
-4. **Voice + Content Pillars** — derives your writing voice and 3–4 content pillars specific to your domain from your actual source material
-5. **Sample posts** — generates 2 draft posts with critique and immediate revision, then collects your feedback one question at a time
-6. **Monthly calendar** — builds a 4-week content plan weighted by pillar, grounded in your source material
+1. **Create you profile** — builds a concise expert profile with your core expertise areas, voice themes, and unique advantages through your LinkedIn profile and other sources you share.
+2. **Build your brand** — Create your writing voice and topics specific to your domain, and refine them based on your real time feedback.
+3. **Develop monthly calendar** — builds monthly content plan based on your brand positioning above.
 
 Every post is grounded in real expertise and real experience — not generic professional content.
-
-## Content pillar types
-
-| Type | Focus | Calendar share |
-|---|---|---|
-| Thought leadership | Industry insights, market observations, contrarian POVs | 20–30% |
-| Proof / Stories | Real projects, outcomes, decisions, before/after | 30–40% |
-| How-To / Expertise | Frameworks, processes, behind-the-scenes of how you work | 30–40% |
-| Conversation | Discussion prompts, research asks, community building | 10–15% |
 
 ## Installation
 
